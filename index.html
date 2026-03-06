@@ -1,0 +1,19 @@
+<canvas id="gameCanvas" width="800" height="400" style="background: #5c94fc;"></canvas>
+<script>
+  const canvas = document.getElementById('gameCanvas');
+  const ctx = canvas.getContext('2d');
+
+  function update() {
+    // 1. 物理演算（移動・衝突）
+    // 2. 描画
+    draw();
+    requestAnimationFrame(update); // 秒間60回のループ
+  }
+
+  function draw() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    // ここにキャラなどを描く
+  }
+
+  update();
+</script>
